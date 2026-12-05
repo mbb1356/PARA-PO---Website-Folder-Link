@@ -1,0 +1,510 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+html { scroll-behavior: smooth; }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.main {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+
+    background-image: linear-gradient(
+        rgba(20, 43, 74, 0.35),
+        rgba(20, 43, 74, 0.35)
+    ), url("banner.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    font-family: sans-serif;
+}   
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    width: auto;
+    justify-content: flex-start;
+}
+
+.logo-img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-right: 0;
+}
+
+.logo {
+    color: white;
+    font-size: 26px;
+    margin: 0;
+}
+
+.navbar {
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    flex: 1;
+    text-align: right;
+}
+
+.menu ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+
+.menu ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 400;
+}
+.menu ul li a:hover {
+    color: #ffb900
+
+}
+.menu ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #ffb900;
+    display: block;
+    margin:auto;
+    transition: 0.5s;
+}
+
+.menu ul li:hover::after{
+    width: 100%;
+}
+
+.menu ul li.active a {
+    color: #ffb900;
+}
+
+.menu ul li.active::after {
+    width: 100%;
+}
+.content {
+    width: 650px;
+    max-width: 90%;
+    margin-left: 6%;
+    margin-top: auto;      
+    margin-bottom: auto;
+    padding-bottom: 80px;
+    color: white;
+}
+
+.content h3 {
+    color: #ffb900;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.content h1 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.content h1 span {
+    color: #ffb900;
+}
+
+.content p {
+    color: #eeeeee;
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+.button {
+    display: inline-block;
+    background: #ffb900;
+    color: #142b4a;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: white;
+}
+.search {
+    display: flex;
+    justify-content: right;
+    margin-bottom: 15px;
+}
+.search input{
+    padding: 10px 15px;
+    width: 250px;
+    height: 45px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+}
+.search button {
+    padding: 0px 15px;
+    height: 45px;
+    font-size: 15px;
+    background: #ffb900;
+    color: #142b4a;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search button:hover {
+    background: burlywood;
+}
+
+/* HOME DETAILS */
+
+.home-details {
+    background: #082b50;
+    color: white;
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.details-heading h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.details-heading h2 span {
+    color: #ffb900;
+}
+
+.details-heading p {
+    max-width: 750px;
+    margin: 0 auto 45px;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #e5e5e5;
+}
+
+/* INFORMATION CARDS */
+
+.details-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.detail-card {
+    background: #123e66;
+    width: 33%;
+    padding: 35px 25px;
+    border-radius: 15px;
+    border: 1px solid #315b7d;
+    transition: 0.3s;
+}
+
+.detail-card:hover {
+    transform: translateY(-8px);
+    border-color: #ffb900;
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.detail-card h3 {
+    color: #ffb900;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.detail-card p {
+    color: #eeeeee;
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* BOTTOM MESSAGE */
+
+.details-bottom {
+    margin-top: 65px;
+}
+
+.details-bottom h3 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+.details-bottom p {
+    color: #dddddd;
+    margin-bottom: 25px;
+}
+
+.details-btn {
+    display: inline-block;
+    background: #ffb900;
+    color: #142b4a;
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.details-btn:hover {
+    background: white;
+}
+
+.extra {
+    background: #082b50;
+    display: flex;
+    justify-content: center;
+    padding: 30px 0 10px;
+}
+
+.extra img {
+    width: 350px;
+    align-items: center;
+    height: auto;
+    border-radius: 15px;
+    display: block;
+    border: 3px solid #ffb900;
+}
+
+
+
+/* ALL ABOUT SECTION */
+
+.about-extra {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    padding: 70px 8%;
+    background: #142b4a;
+    color: white;
+}
+
+.about-extra img {
+    width: 40%;
+    border-radius: 15px;
+    border: 3px solid #ffb900;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.about-text span {
+    color: #ffb900;
+}
+
+.about-text p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+
+/* MISSION AND VISION */
+
+.mission-section {
+    background: #07577e;
+    color: white;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.mission-section h2 {
+    color: #ffb900;
+    font-size: 32px;
+}
+
+.mission-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.mission-card {
+    flex: 1;
+    background: #176b98;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+.mission-card h3 {
+    color: #ffb900;
+    margin-bottom: 15px;
+}
+
+.mission-card p {
+    line-height: 1.8;
+}
+
+
+/* WHAT WE OFFER */
+
+.services-home {
+    background: #142b4a;
+    color: white;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.services-home h2 {
+    color: #ffb900;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.service-card {
+    background: #214a70;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #426b8c;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: #ffb900;
+}
+
+.service-card h3 {
+    color: #ffb900;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    line-height: 1.7;
+}
+
+
+/* WHO IS IT FOR */
+
+.users-home {
+    background: #07577e;
+    color: white;
+    padding: 60px 8%;
+    text-align: center;
+}
+
+.users-home h2 {
+    color: #ffb900;
+    font-size: 32px;
+}
+
+.users-container {
+    display: flex;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.user-card {
+    flex: 1;
+    background: #176b98;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.user-card h3 {
+    color: #ffb900;
+    margin-bottom: 15px;
+}
+
+.user-card p {
+    line-height: 1.7;
+}
+
+
+/* WHY PARA PO */
+
+.why-home {
+    background: #142b4a;
+    color: white;
+    text-align: center;
+    padding: 60px 15%;
+}
+
+.why-home h2 {
+    color: #ffb900;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.why-home p {
+    line-height: 1.8;
+}
+
+
+/* NEXT RIDE */
+
+.next-ride {
+    background: #07577e;
+    color: white;
+    text-align: center;
+    padding: 60px 10%;
+}
+
+.next-ride h2 {
+    font-size: 35px;
+    color: #ffb900;
+}
+
+.next-ride p {
+    margin: 20px 0 30px;
+}
+
+
+/* HOMEPAGE FOOTER */
+
+.home-footer {
+    background: #0b1d35;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+.home-footer h3 {
+    color: #ffb900;
+    margin-bottom: 10px;
+}
+
+.home-footer p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+
+
+
+
+
+
+
+
